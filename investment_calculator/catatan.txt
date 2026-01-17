@@ -1,0 +1,9 @@
+math.pow hanya bekerja dengan tipe data float
+
+go mod init example.com/first-app
+go mod tidy??, buat ...
+go build
+./first-app
+
+
+
